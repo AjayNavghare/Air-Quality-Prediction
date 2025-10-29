@@ -1,0 +1,9 @@
+pandas
+matplotlib
+requests
+beautifulsoup4
+lxml
+numpy
+Flask
+scikit-learn
+xgboost
